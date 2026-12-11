@@ -1,0 +1,225 @@
+/* Shared design for About, Research, Students, and Teaching. */
+:root {
+  color-scheme: light;
+  --ink: #273e36;
+  --muted: #626d64;
+  --line: #dce2d9;
+  --surface: #fdfcf9;
+  --accent: #285845;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--surface); font: 16px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible { outline: 2px solid #647e6f; outline-offset: 3px; }
+.site-header { max-width: 1050px; margin: auto; padding: 30px 32px 22px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); gap: 20px; }
+.brand { font-family: Georgia, serif; font-size: 25px; }
+.nav { display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; }
+.nav .active { font-weight: 700; }
+main { max-width: 1050px; margin: auto; padding: 36px 32px 70px; }
+h1 { font: normal 44px/1.12 Georgia, serif; margin: 0 0 20px; }
+h2 { font: normal 25px/1.2 Georgia, serif; margin: 30px 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+[hidden] { display: none !important; }
+
+/* About */
+.bio { font-size: 16px; line-height: 1.75; min-width: 0; }
+.bio p { margin: 0 0 17px; }
+.bio a { text-decoration: underline; text-decoration-color: #baccc0; text-underline-offset: 3px; }
+.bio a:hover { text-decoration-color: var(--accent); }
+.bio .hiring { border-left: 2px solid #8ba693; padding-left: 16px; margin-top: 26px; }
+
+/* Research */
+.filter-label { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+.filters { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 24px; }
+.filters button { background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 20px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
+.publication { display: grid; grid-template-columns: 45px minmax(0,1fr); gap: 15px; padding: 13px 0; border-bottom: 1px solid #e9ece6; }
+.number { font-size: 14px; font-weight: 650; color: #68796c; font-variant-numeric: tabular-nums; }
+.paper-title { font-size: 17px; font-weight: 650; line-height: 1.4; }
+.pdf { margin-left: 6px; font-size: 11px; white-space: nowrap; }
+.authors, .venue { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 3px; }
+.authors strong { color: inherit; font-weight: 650; }
+.award { font-size: 13px; color: var(--accent); margin-top: 3px; font-weight: 500; }
+
+/* Students */
+.student-list { list-style: none; padding: 0; margin: 0; }
+.student { padding: 14px 0; border-bottom: 1px solid #e9ece6; }
+.student-name { font-weight: 650; font-size: 17px; }
+.student-detail { font-size: 14px; color: var(--muted); margin-top: 3px; }
+
+/* Teaching */
+.course-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.course { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 15px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid #e9ece6; }
+.course-term { color: var(--muted); font-size: 14px; font-weight: 650; }
+.course-title { font-size: 17px; font-weight: 650; }
+
+@media (max-width: 570px) {
+  .site-header { padding: 20px; align-items: flex-start; flex-direction: column; gap: 10px; }
+  .nav { gap: 18px; }
+  main { padding: 28px 20px 50px; }
+  h1 { font-size: 36px; }
+  .publication { grid-template-columns: 36px minmax(0,1fr); gap: 9px; }
+  .course { grid-template-columns: minmax(0,1fr); gap: 3px; }
+}
+
+/* Homepage research directions and structured teaching sections */
+.about-section { margin-top: 29px; }
+.about-section h2 { margin-top: 0; margin-bottom: 13px; }
+.bio .section-link { margin: 9px 0 0; font-size: 14px; }
+.bio .hiring { margin-top: 0; }
+.course-detail { font-size: 14px; color: var(--muted); margin-top: 3px; }
+
+
+/* Homepage hero — same content width and visual language as Research. */
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  align-items: start;
+  gap: 42px;
+  padding: 10px 0 36px;
+  border-bottom: 1px solid var(--line);
+}
+.hero-copy { min-width: 0; }
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: 13px;
+  color: #68796c;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.hero-name {
+  color: var(--ink);
+  font-family: Georgia, serif;
+  font-size: clamp(50px, 6.3vw, 72px);
+  letter-spacing: -.025em;
+  font-weight: 400;
+  line-height: 1.06;
+  margin: 0 0 17px;
+}
+.hero-affiliation { color: var(--muted); font-size: 19px; line-height: 1.45; }
+.hero-links { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; font-size: 15px; margin-top: 22px; }
+.hero-links span { color: var(--muted); }
+.hero-portrait { display: block; width: 100%; height: auto; max-height: 320px; object-fit: cover; object-position: center; border-radius: 7px; }
+.home-bio { max-width: 100%; }
+.home-bio .about-section { margin-top: 30px; }
+.home-bio .about-section h2 { font-size: 25px; }
+.home-bio .home-bio @media (max-width: 700px) {
+  .home-hero { grid-template-columns: minmax(0, 1fr) 180px; gap: 25px; }
+  .hero-name { font-size: 50px; }
+  .hero-affiliation { font-size: 17px; }
+  }
+@media (max-width: 520px) {
+  .home-hero { grid-template-columns: 1fr; gap: 24px; padding: 0 0 28px; }
+  .hero-portrait { width: 180px; max-height: 240px; }
+  .hero-name { font-size: 48px; }
+    .hero-links { gap: 12px; }
+}
+
+
+/* Homepage research directions: reference layout */
+.home-bio section[aria-labelledby="research-directions"] {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink, #273e36);
+  margin-top: 28px;
+  padding-bottom: 29px;
+  border-bottom: 1px solid var(--line, #dce2d9);
+}
+.home-bio #research-directions {
+  font: 650 22px/1.3 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink, #273e36);
+  border: 0;
+  margin: 0 0 23px;
+  padding: 0;
+}
+.home-bio .research-directions {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 11px;
+}
+.home-bio .direction-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 118px;
+  padding: 16px;
+  margin: 0;
+  border: 1px solid var(--line, #dce2d9);
+  border-radius: 10px;
+  background: var(--surface, #fdfcf9);
+}
+.home-bio .direction-card .direction-icon {
+  display: block;
+  color: var(--accent, #285845);
+  width: 20px;
+  height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+  margin: 0 0 12px;
+  flex: 0 0 20px;
+}
+.home-bio .direction-card h3 {
+  margin: 0 0 10px;
+  padding: 0;
+  color: var(--ink, #273e36);
+  font: 500 17px/1.3 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.home-bio .direction-card p {
+  margin: 0;
+  padding: 0;
+  color: #728478;
+  font: 400 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+@media (max-width: 570px) {
+  .home-bio .research-directions { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
+}
+
+.home-papers { padding: 0; margin: 0; list-style: none; }
+.home-paper {
+  display: block;
+  padding: 13px 0;
+  border-bottom: 1px solid #e9ece6;
+}
+
+
+
+/* Current PhD student portraits — former student list is unchanged. */
+.current-student-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.current-student-list .student-with-photo {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  min-width: 0;
+}
+.student-photo {
+  display: block;
+  width: 112px;
+  height: 112px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px;
+}
+.student-info { min-width: 0; }
+.student-info .student-name { overflow-wrap: anywhere; }
+@media (max-width: 650px) {
+  .current-student-list { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 380px) {
+  .current-student-list .student-with-photo { grid-template-columns: 90px minmax(0, 1fr); gap: 12px; }
+  .student-photo { width: 90px; height: 90px; }
+}

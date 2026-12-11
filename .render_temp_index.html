@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Evi Micha</title>
+  <link rel="stylesheet" href="site.css?v=6">
+  <style id="research-directions-layout">
+/* Homepage research directions: reference layout */
+.home-bio section[aria-labelledby="research-directions"] {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink, #273e36);
+  margin-top: 28px;
+  padding-bottom: 29px;
+  border-bottom: 1px solid var(--line, #dce2d9);
+}
+.home-bio #research-directions {
+  font: 650 22px/1.3 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink, #273e36);
+  border: 0;
+  margin: 0 0 23px;
+  padding: 0;
+}
+.home-bio .research-directions {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 11px;
+}
+.home-bio .direction-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 118px;
+  padding: 16px;
+  margin: 0;
+  border: 1px solid var(--line, #dce2d9);
+  border-radius: 10px;
+  background: var(--surface, #fdfcf9);
+}
+.home-bio .direction-card .direction-icon {
+  display: block;
+  color: var(--accent, #285845);
+  width: 20px;
+  height: 20px;
+  max-width: 20px;
+  max-height: 20px;
+  margin: 0 0 12px;
+  flex: 0 0 20px;
+}
+.home-bio .direction-card h3 {
+  margin: 0 0 10px;
+  padding: 0;
+  color: var(--ink, #273e36);
+  font: 500 17px/1.3 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.home-bio .direction-card p {
+  margin: 0;
+  padding: 0;
+  color: #728478;
+  font: 400 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+@media (max-width: 570px) {
+  .home-bio .research-directions { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
+}
+</style>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">Evi Micha</a><nav class="nav" aria-label="Main"><a class="active" aria-current="page" href="index.html">About</a><a href="research-updated.html">Research</a><a href="students.html">Students</a><a href="teaching.html">Teaching</a><a href="https://evi-micha.github.io/Evi_CV.pdf">CV</a></nav></header>
+<main class="home">
+  <section class="home-hero" aria-labelledby="home-name">
+    <div class="hero-copy">
+      <div class="hero-eyebrow">Computer Science · USC</div>
+      <h1 id="home-name" class="hero-name">Evi Micha</h1>
+      <div class="hero-affiliation">Assistant Professor of Computer Science<br>University of Southern California</div>
+      <nav class="hero-links" aria-label="Academic profiles">
+        <a href="mailto:evi.micha@usc.edu">Email</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://scholar.google.com/citations?user=Q4fRcEoAAAAJ">Google Scholar</a>
+      </nav>
+    </div>
+    <img class="hero-portrait" src="./Evi Micha - Homepage_files/face.jpg" alt="Evi Micha">
+  </section>
+  <div class="bio home-bio">
+    <section class="about-section" aria-labelledby="about-me">
+      <h2 id="about-me">About me</h2>
+      <p>My research lies at the intersection of computer science, particularly artificial intelligence and theoretical computer science, and economics. I develop mathematical and algorithmic foundations for representing heterogeneous preferences and making fair and effective collective decisions.</p>
+      <p>I am an Assistant Professor in the <a href="https://www.cs.usc.edu" target="_blank"> Thomas Lord Department of Computer Science</a> at the <a href="https://www.usc.edu" target="_blank"> University of Southern California</a>. I am a part of the <a href="https://viterbi-web.usc.edu/~cstheory/" target="_blank"> Theory Group</a> and the <a href="https://live-usc-cais.pantheonsite.io" target="_blank"> Center for AI in Society</a>. I also serve as Associate Director of the <a href="https://sites.usc.edu/ietc/">USC Institute on Ethics and Trust in Computing (IETC)</a> and am a Faculty Affiliate of the <a href="https://srinstitute.utoronto.ca/">Schwartz Reisman Institute for Technology and Society (SRI)</a> at the University of Toronto. I co-organize the <a href="https://calendar.usc.edu/event/ietc-reading-group-an-interdisciplinary-reading-group-on-ai-philosophy-and-society">IETC Reading Group on AI, Philosophy, and Society</a> with John Hawthorne.</p>
+      <p>Before joining USC, I was a postdoctoral fellow at <a href="https://www.harvard.edu//" target="_blank">Harvard University</a>, working with <a href="https://procaccia.info/" target="_blank">Ariel Procaccia</a>. I completed my PhD degree in the <a href="http://web.cs.toronto.edu/" target="_blank">Department of Computer Science</a> at the <a href="https://www.utoronto.ca/" target="_blank">University of Toronto</a>, where I was part of the <a href="http://www.cs.toronto.edu/theory/" target="_blank">Theory Group</a> and advised by <a href="http://www.cs.toronto.edu/~nisarg/" target="_blank">Nisarg Shah</a>. During my PhD, I was also affiliated with the <a href="https://vectorinstitute.ai" target="_blank">Vector Institute for Artificial Intelligence</a> and was a graduate fellow at the Schwartz Reisman Institute. </p>
+    </section>
+    <section class="about-section" aria-labelledby="research-directions">
+        <h2 id="research-directions">Research directions</h2>
+        <div class="research-directions">
+          <article class="direction-card">
+            <svg class="direction-icon" width="20" height="20" style="width:20px;height:20px;max-width:20px;max-height:20px;flex:none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 18V5.5a2.5 2.5 0 0 0-4.8-1 3.4 3.4 0 0 0-4 3.3 3.5 3.5 0 0 0 0 6 4 4 0 0 0 5 5.2A2.6 2.6 0 0 0 12 18Zm0 0V5.5a2.5 2.5 0 0 1 4.8-1 3.4 3.4 0 0 1 4 3.3 3.5 3.5 0 0 1 0 6 4 4 0 0 1-5 5.2A2.6 2.6 0 0 1 12 18ZM7 8c0 1.5.8 2.5 2 3M5 14c1.6-.2 2.8.2 3.6 1.2M17 8c0 1.5-.8 2.5-2 3M19 14c-1.6-.2-2.8.2-3.6 1.2"/></svg>
+            <h3>AI Alignment</h3>
+            <p>Pluralistic alignment from human feedback</p>
+          </article>
+          <article class="direction-card">
+            <svg class="direction-icon" width="20" height="20" style="width:20px;height:20px;max-width:20px;max-height:20px;flex:none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V21M22 21v-2.5a4 4 0 0 0-3-3.9"/><circle cx="9" cy="7.5" r="3.5"/><path d="M16 4.3a3.5 3.5 0 0 1 0 6.4"/></svg>
+            <h3>Computational Social Choice</h3>
+            <p>Representation and collective decisions</p>
+          </article>
+          <article class="direction-card">
+            <svg class="direction-icon" width="20" height="20" style="width:20px;height:20px;max-width:20px;max-height:20px;flex:none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M8 21h8M3 7h18M6 7l-3 7h6l-3-7ZM18 7l-3 7h6l-3-7Z"/><path d="M3 14a3 3 0 0 0 6 0M15 14a3 3 0 0 0 6 0"/></svg>
+            <h3>Algorithmic Fairness</h3>
+            <p>Fair and efficient algorithms</p>
+          </article>
+          <article class="direction-card">
+            <svg class="direction-icon" width="20" height="20" style="width:20px;height:20px;max-width:20px;max-height:20px;flex:none;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9h18L12 3 3 9ZM3 21h18M5 18h14M6 9v9M12 9v9M18 9v9"/></svg>
+            <h3>Democratic Innovation</h3>
+            <p>Citizens’ assemblies and sortition</p>
+          </article>
+        </div>
+      </section>
+    <section class="about-section" aria-labelledby="selected-publications">
+        <h2 id="selected-publications">Selected publications</h2>
+        <ul class="home-papers">
+          <li class="home-paper"><div><a class="paper-title" href="research-updated.html#C31">Understanding Human Perception of Representation in Citizens’ Assemblies: An Empirical Study</a><div class="authors">Yusuf Hakan Kalaycı, Vasilis Varsamis, Nick Gill and Evi Micha</div><div class="venue">AAAI-27</div></div></li>
+          <li class="home-paper"><div><a class="paper-title" href="research-updated.html#C29">Proportionality in Ranking Compression</a><div class="authors">Daniel Halpern, Xinyu Liu, Evi Micha, Yu Peng Ng and Warut Suksompong</div><div class="venue">NeurIPS-26</div></div></li>
+          <li class="home-paper"><div><a class="paper-title" href="research-updated.html#C25">Pairwise Calibrated Rewards for Pluralistic Alignment</a><div class="authors">Daniel Halpern, Evi Micha, Ariel D. Procaccia and Itai Shapira</div><div class="venue">NeurIPS-25</div></div></li>
+          <li class="home-paper"><div><a class="paper-title" href="research-updated.html#C21">Axioms for AI Alignment from Human Feedback</a><div class="authors">Luise Ge, Daniel Halpern, Evi Micha, Ariel D. Procaccia, Itai Shapira, Yevgeniy Vorobeychik and Junlin Wu</div><div class="venue">NeurIPS-24</div></div></li>
+        </ul>
+        <p class="section-link"><a href="research-updated.html">View all publications</a> →</p>
+      </section>
+  </div>
+</main>
+<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+	  ga('create', 'UA-151103076-1');
+	  ga('send', 'pageview');    
+    </script>
+</body>
+</html>
+<script>window.scrollTo(0, 0); setTimeout(function() { window.scrollTo(0, 0); },200)</script>
